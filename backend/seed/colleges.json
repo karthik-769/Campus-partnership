@@ -1,0 +1,154 @@
+[
+  {
+    "slug": "complete-hyderabad-engineering-college",
+    "name": "Complete Hyderabad Engineering College (Demo)",
+    "institutionType": "Engineering college",
+    "website": null,
+    "city": "Hyderabad",
+    "district": "Rangareddy",
+    "state": "Telangana",
+    "branches": ["CSE", "IT", "ECE", "EEE", "Mechanical"],
+    "departments": ["Computer Science and Engineering", "Information Technology", "Electronics and Communication Engineering", "Electrical and Electronics Engineering", "Mechanical Engineering"],
+    "studentStrengthIndicators": { "totalEngineeringStudents": 1860, "cseItStudents": 720, "finalYearStudents": 410 },
+    "placementRequirements": ["Improve placement conversion for CSE and IT", "Increase product-company recruitment", "Provide structured interview preparation"],
+    "internshipRequirements": ["Secure software internships for pre-final-year students", "Create project-based industry exposure"],
+    "trainingRequirements": ["Python", "SQL", "Cloud fundamentals", "Data structures", "Communication skills"],
+    "collaborationGoals": ["Technical workshops", "Placement preparation", "Student projects", "Guest lectures", "Industrial visits"],
+    "contacts": [],
+    "source": { "sourceUrl": null, "retrievedAt": "2026-12-01T00:00:00.000Z", "verificationStatus": "unverified", "dataOrigin": "synthetic_demo" },
+    "notes": "Complete synthetic demonstration record with populated fields. Not a real institutional profile."
+  },
+  {
+    "slug": "complete-warangal-technology-college",
+    "name": "Complete Warangal Technology College (Demo)",
+    "institutionType": "Engineering college",
+    "website": null,
+    "city": "Warangal",
+    "district": "Warangal",
+    "state": "Telangana",
+    "branches": ["CSE", "AI-DS", "ECE", "Civil"],
+    "departments": ["Computer Science and Engineering", "Artificial Intelligence and Data Science", "Electronics and Communication Engineering", "Civil Engineering"],
+    "studentStrengthIndicators": { "totalEngineeringStudents": 1420, "cseItStudents": 540, "finalYearStudents": 300 },
+    "placementRequirements": ["Increase placement rate for AI-DS students", "Build stronger recruiter engagement", "Improve student project portfolios"],
+    "internshipRequirements": ["Analytics and embedded-systems internships", "Industry mentoring for final-year projects"],
+    "trainingRequirements": ["Python", "Machine learning basics", "Embedded systems", "IoT", "Aptitude and communication"],
+    "collaborationGoals": ["Research projects", "Industry mentoring", "Hackathons", "Technical workshops", "Faculty development"],
+    "contacts": [],
+    "source": { "sourceUrl": null, "retrievedAt": "2026-12-02T00:00:00.000Z", "verificationStatus": "unverified", "dataOrigin": "synthetic_demo" },
+    "notes": "Complete synthetic demonstration record with populated fields. Not a real institutional profile."
+  },
+  {
+    "slug": "demo-hyderabad-institute-of-technology",
+    "name": "Demo Hyderabad Institute of Technology",
+    "city": "Hyderabad",
+    "district": "Hyderabad",
+    "state": "Telangana",
+    "branches": ["CSE", "IT", "ECE", "EEE"],
+    "departments": ["Computer Science and Engineering", "Information Technology", "Electronics and Communication Engineering", "Electrical and Electronics Engineering"],
+    "placementRequirements": ["Improve software placement readiness", "Increase industry exposure"],
+    "internshipRequirements": ["Summer internships for CSE and IT students"],
+    "trainingRequirements": ["Python", "SQL", "Cloud fundamentals"],
+    "collaborationGoals": ["Technical workshops", "Placement preparation", "Student projects"],
+    "source": { "sourceUrl": null, "verificationStatus": "unverified", "dataOrigin": "synthetic_demo" },
+    "notes": "Synthetic demonstration record; not a real institutional profile."
+  },
+  {
+    "slug": "demo-secunderabad-engineering-college",
+    "name": "Demo Secunderabad Engineering College",
+    "city": "Secunderabad",
+    "district": "Medchal-Malkajgiri",
+    "state": "Telangana",
+    "branches": ["CSE", "ECE", "Mechanical"],
+    "departments": ["Computer Science and Engineering", "Electronics and Communication Engineering", "Mechanical Engineering"],
+    "placementRequirements": ["More product-company opportunities", "Interview readiness"],
+    "internshipRequirements": ["Core and software internships"],
+    "trainingRequirements": ["Java", "Embedded systems", "CAD"],
+    "collaborationGoals": ["Guest lectures", "Industrial visits", "Faculty development"],
+    "source": { "sourceUrl": null, "verificationStatus": "unverified", "dataOrigin": "synthetic_demo" },
+    "notes": "Synthetic demonstration record; not a real institutional profile."
+  },
+  {
+    "slug": "demo-gachibowli-college-of-engineering",
+    "name": "Demo Gachibowli College of Engineering",
+    "city": "Hyderabad",
+    "district": "Rangareddy",
+    "state": "Telangana",
+    "branches": ["CSE", "IT", "AI-DS"],
+    "departments": ["Computer Science and Engineering", "Information Technology", "Artificial Intelligence and Data Science"],
+    "placementRequirements": ["Data and AI project experience"],
+    "internshipRequirements": ["Internships in analytics and software"],
+    "trainingRequirements": ["Python", "Data analytics", "Machine learning basics"],
+    "collaborationGoals": ["Research projects", "Industry mentoring", "Hackathons"],
+    "source": { "sourceUrl": null, "verificationStatus": "unverified", "dataOrigin": "synthetic_demo" },
+    "notes": "Synthetic demonstration record; not a real institutional profile."
+  },
+  {
+    "slug": "demo-warangal-technical-campus",
+    "name": "Demo Warangal Technical Campus",
+    "city": "Warangal",
+    "district": "Warangal",
+    "state": "Telangana",
+    "branches": ["CSE", "ECE", "Civil"],
+    "departments": ["Computer Science and Engineering", "Electronics and Communication Engineering", "Civil Engineering"],
+    "placementRequirements": ["Improve recruiter reach", "Strengthen communication skills"],
+    "internshipRequirements": ["Regional industry internships"],
+    "trainingRequirements": ["Full-stack development", "IoT", "Project management"],
+    "collaborationGoals": ["Industry-sponsored projects", "Technical training"],
+    "source": { "sourceUrl": null, "verificationStatus": "unverified", "dataOrigin": "synthetic_demo" },
+    "notes": "Synthetic demonstration record; not a real institutional profile."
+  },
+  {
+    "slug": "demo-hitech-city-engineering-school",
+    "name": "Demo Hitech City Engineering School",
+    "city": "Hyderabad",
+    "district": "Rangareddy",
+    "state": "Telangana",
+    "branches": ["CSE", "EEE", "Mechanical"],
+    "departments": ["Computer Science and Engineering", "Electrical and Electronics Engineering", "Mechanical Engineering"],
+    "placementRequirements": ["More campus recruitment drives", "Industry-aligned capstone projects"],
+    "internshipRequirements": ["Internships for final-year students"],
+    "trainingRequirements": ["Cloud", "Power systems", "Manufacturing automation"],
+    "collaborationGoals": ["Placement drives", "Industrial visits", "Capstone mentoring"],
+    "source": { "sourceUrl": null, "verificationStatus": "unverified", "dataOrigin": "synthetic_demo" },
+    "notes": "Synthetic demonstration record; not a real institutional profile."
+  },
+  {
+    "slug": "demo-kukatpally-institute-of-engineering",
+    "name": "Demo Kukatpally Institute of Engineering",
+    "institutionType": "Engineering college",
+    "city": "Hyderabad",
+    "district": "Medchal-Malkajgiri",
+    "state": "Telangana",
+    "branches": [
+      "CSE",
+      "IT",
+      "ECE"
+    ],
+    "departments": [
+      "Computer Science and Engineering",
+      "Information Technology",
+      "Electronics and Communication Engineering"
+    ],
+    "placementRequirements": [
+      "Improve coding-round clearance"
+    ],
+    "internshipRequirements": [
+      "Software internships for third-year students"
+    ],
+    "trainingRequirements": [
+      "Python",
+      "SQL",
+      "Data structures"
+    ],
+    "collaborationGoals": [
+      "Technical workshops",
+      "Placement preparation"
+    ],
+    "source": {
+      "sourceUrl": null,
+      "verificationStatus": "unverified",
+      "dataOrigin": "synthetic_demo"
+    },
+    "notes": "Synthetic demonstration record; not a real institutional profile."
+  }
+]

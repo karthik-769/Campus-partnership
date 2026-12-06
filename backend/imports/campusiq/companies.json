@@ -1,0 +1,483 @@
+[
+  {
+    "name": "Acme Systems (Demo)",
+    "industry": "IT Services",
+    "location": "Hyderabad",
+    "website": "https://acme.example.com",
+    "description": "Fictional it services company created for demonstration.",
+    "relevantDepartments": [
+      "CSE",
+      "IT",
+      "ECE"
+    ],
+    "technologies": [
+      "Python",
+      "SQL",
+      "Java"
+    ],
+    "services": [
+      "Application development",
+      "Support services"
+    ],
+    "collaborationAreas": [
+      "Campus recruitment",
+      "Internships"
+    ],
+    "contact": {
+      "name": "Neha Verma",
+      "designation": "Campus Relations Lead",
+      "email": "campus@acme.example.com",
+      "address": ""
+    },
+    "sourceUrl": "",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "name": "Bluepeak Software (Demo)",
+    "industry": "Product Software",
+    "location": "Bengaluru",
+    "website": "https://bluepeak.example.com",
+    "description": "Fictional product software company created for demonstration.",
+    "relevantDepartments": [
+      "CSE",
+      "IT"
+    ],
+    "technologies": [
+      "Java",
+      "Data structures",
+      "SQL"
+    ],
+    "services": [
+      "SaaS products"
+    ],
+    "collaborationAreas": [
+      "Campus recruitment",
+      "Hackathons"
+    ],
+    "contact": {
+      "name": "Rohit Menon",
+      "designation": "Campus Relations Lead",
+      "email": "campus@bluepeak.example.com",
+      "address": ""
+    },
+    "sourceUrl": "",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "name": "Corvid Labs (Demo)",
+    "industry": "Cybersecurity",
+    "location": "Hyderabad",
+    "website": "https://corvid.example.com",
+    "description": "Fictional cybersecurity company created for demonstration.",
+    "relevantDepartments": [
+      "CSE",
+      "IT",
+      "ECE"
+    ],
+    "technologies": [
+      "Networking",
+      "Cybersecurity",
+      "Python"
+    ],
+    "services": [
+      "Security audits"
+    ],
+    "collaborationAreas": [
+      "Technical workshops",
+      "Internships"
+    ],
+    "contact": {
+      "name": "Sana Ali",
+      "designation": "Campus Relations Lead",
+      "email": "campus@corvid.example.com",
+      "address": ""
+    },
+    "sourceUrl": "",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "name": "Deltaworks Infra (Demo)",
+    "industry": "Construction",
+    "location": "Vijayawada",
+    "website": "https://deltaworks.example.com",
+    "description": "Fictional construction company created for demonstration.",
+    "relevantDepartments": [
+      "Civil",
+      "Mechanical",
+      "EEE"
+    ],
+    "technologies": [
+      "AutoCAD",
+      "Site planning"
+    ],
+    "services": [
+      "Infrastructure projects"
+    ],
+    "collaborationAreas": [
+      "Industrial visits",
+      "Campus recruitment"
+    ],
+    "contact": {
+      "name": "Kiran Rao",
+      "designation": "Campus Relations Lead",
+      "email": "campus@deltaworks.example.com",
+      "address": ""
+    },
+    "sourceUrl": "",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "name": "Evergrid Energy (Demo)",
+    "industry": "Power and Energy",
+    "location": "Chennai",
+    "website": "https://evergrid.example.com",
+    "description": "Fictional power and energy company created for demonstration.",
+    "relevantDepartments": [
+      "EEE",
+      "ECE",
+      "Mechanical"
+    ],
+    "technologies": [
+      "PLC",
+      "MATLAB",
+      "Circuit design"
+    ],
+    "services": [
+      "Grid automation"
+    ],
+    "collaborationAreas": [
+      "Industrial visits",
+      "Internships"
+    ],
+    "contact": {
+      "name": "Divya Nair",
+      "designation": "Campus Relations Lead",
+      "email": "campus@evergrid.example.com",
+      "address": ""
+    },
+    "sourceUrl": "",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "name": "Fintrix Analytics (Demo)",
+    "industry": "Financial Technology",
+    "location": "Bengaluru",
+    "website": "https://fintrix.example.com",
+    "description": "Fictional financial technology company created for demonstration.",
+    "relevantDepartments": [
+      "CSE",
+      "IT",
+      "AI-DS"
+    ],
+    "technologies": [
+      "Python",
+      "SQL",
+      "Machine learning basics"
+    ],
+    "services": [
+      "Analytics platforms"
+    ],
+    "collaborationAreas": [
+      "Student projects",
+      "Campus recruitment"
+    ],
+    "contact": {
+      "name": "Arun Pillai",
+      "designation": "Campus Relations Lead",
+      "email": "campus@fintrix.example.com",
+      "address": ""
+    },
+    "sourceUrl": "",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "name": "Gridline Cloud (Demo)",
+    "industry": "Cloud Services",
+    "location": "Pune",
+    "website": "https://gridline.example.com",
+    "description": "Fictional cloud services company created for demonstration.",
+    "relevantDepartments": [
+      "CSE",
+      "IT",
+      "ECE"
+    ],
+    "technologies": [
+      "Cloud fundamentals",
+      "Linux",
+      "Networking"
+    ],
+    "services": [
+      "Cloud migration"
+    ],
+    "collaborationAreas": [
+      "Technical workshops",
+      "Campus recruitment"
+    ],
+    "contact": {
+      "name": "",
+      "designation": "",
+      "email": "",
+      "address": ""
+    },
+    "sourceUrl": "",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "name": "Helio Embedded (Demo)",
+    "industry": "Electronics",
+    "location": "Hyderabad",
+    "website": "https://helio.example.com",
+    "description": "Fictional electronics company created for demonstration.",
+    "relevantDepartments": [
+      "ECE",
+      "EEE"
+    ],
+    "technologies": [
+      "C/C++",
+      "Microcontrollers",
+      "IoT"
+    ],
+    "services": [
+      "Embedded product design"
+    ],
+    "collaborationAreas": [
+      "Student projects",
+      "Internships"
+    ],
+    "contact": {
+      "name": "Pooja Shetty",
+      "designation": "Campus Relations Lead",
+      "email": "campus@helio.example.com",
+      "address": ""
+    },
+    "sourceUrl": "",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "name": "Ironclad Motors (Demo)",
+    "industry": "Automotive",
+    "location": "Anantapur",
+    "website": "https://ironclad.example.com",
+    "description": "Fictional automotive company created for demonstration.",
+    "relevantDepartments": [
+      "Mechanical",
+      "EEE"
+    ],
+    "technologies": [
+      "AutoCAD",
+      "Manufacturing"
+    ],
+    "services": [
+      "Vehicle components"
+    ],
+    "collaborationAreas": [
+      "Industrial visits"
+    ],
+    "contact": {
+      "name": "Mahesh Babu",
+      "designation": "Campus Relations Lead",
+      "email": "campus@ironclad.example.com",
+      "address": ""
+    },
+    "sourceUrl": "",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "name": "Junova AI (Demo)",
+    "industry": "Artificial Intelligence",
+    "location": "Hyderabad",
+    "website": "https://junova.example.com",
+    "description": "Fictional artificial intelligence company created for demonstration.",
+    "relevantDepartments": [
+      "CSE",
+      "AI-DS"
+    ],
+    "technologies": [
+      "Python",
+      "Machine learning basics",
+      "Data structures"
+    ],
+    "services": [
+      "AI consulting"
+    ],
+    "collaborationAreas": [
+      "Guest lectures",
+      "Internships"
+    ],
+    "contact": {
+      "name": "",
+      "designation": "",
+      "email": "",
+      "address": ""
+    },
+    "sourceUrl": "",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "name": "Kestrel Data Works (Demo)",
+    "industry": "Data Engineering",
+    "location": "Hyderabad",
+    "website": "https://kestrel.example.com",
+    "description": "Fictional data engineering company created for demonstration.",
+    "relevantDepartments": [
+      "CSE",
+      "IT",
+      "AI-DS"
+    ],
+    "technologies": [
+      "SQL",
+      "Python",
+      "APIs"
+    ],
+    "services": [
+      "Data pipelines"
+    ],
+    "collaborationAreas": [
+      "Student projects"
+    ],
+    "contact": {
+      "name": "Farhan Sheikh",
+      "designation": "Campus Relations Lead",
+      "email": "campus@kestrel.example.com",
+      "address": ""
+    },
+    "sourceUrl": "",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "name": "Lumen Web Studio (Demo)",
+    "industry": "Web Development",
+    "location": "Warangal",
+    "website": "https://lumen.example.com",
+    "description": "Fictional web development company created for demonstration.",
+    "relevantDepartments": [
+      "CSE",
+      "IT"
+    ],
+    "technologies": [
+      "JavaScript",
+      "REST APIs",
+      "Deployment"
+    ],
+    "services": [
+      "Web applications"
+    ],
+    "collaborationAreas": [
+      "Internships"
+    ],
+    "contact": {
+      "name": "Swathi Reddy",
+      "designation": "Campus Relations Lead",
+      "email": "campus@lumen.example.com",
+      "address": ""
+    },
+    "sourceUrl": "",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "name": "Monsoon Telecom (Demo)",
+    "industry": "Telecommunications",
+    "location": "Secunderabad",
+    "website": "https://monsoon.example.com",
+    "description": "Fictional telecommunications company created for demonstration.",
+    "relevantDepartments": [
+      "ECE",
+      "CSE"
+    ],
+    "technologies": [
+      "Networking",
+      "IoT protocols",
+      "Embedded systems"
+    ],
+    "services": [
+      "Network operations"
+    ],
+    "collaborationAreas": [
+      "Technical workshops"
+    ],
+    "contact": {
+      "name": "Vivek Sharma",
+      "designation": "Campus Relations Lead",
+      "email": "campus@monsoon.example.com",
+      "address": ""
+    },
+    "sourceUrl": "",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "name": "Northstar Health Tech (Demo)",
+    "industry": "Health Technology",
+    "location": "Hyderabad",
+    "website": "https://northstar.example.com",
+    "description": "Fictional health technology company created for demonstration.",
+    "relevantDepartments": [
+      "CSE",
+      "ECE",
+      "AI-DS"
+    ],
+    "technologies": [
+      "Python",
+      "Sensors",
+      "Data analysis"
+    ],
+    "services": [
+      "Medical devices software"
+    ],
+    "collaborationAreas": [
+      "Student projects",
+      "Guest lectures"
+    ],
+    "contact": {
+      "name": "Anjali Das",
+      "designation": "Campus Relations Lead",
+      "email": "campus@northstar.example.com",
+      "address": ""
+    },
+    "sourceUrl": "",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "name": "Orbit Build Consultants (Demo)",
+    "industry": "Civil Consulting",
+    "location": "Hyderabad",
+    "website": "https://orbit.example.com",
+    "description": "Fictional civil consulting company created for demonstration.",
+    "relevantDepartments": [
+      "Civil"
+    ],
+    "technologies": [
+      "AutoCAD",
+      "Estimation"
+    ],
+    "services": [
+      "Structural consulting"
+    ],
+    "collaborationAreas": [
+      "Industrial visits",
+      "Internships"
+    ],
+    "contact": {
+      "name": "",
+      "designation": "",
+      "email": "",
+      "address": ""
+    },
+    "sourceUrl": "",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  }
+]

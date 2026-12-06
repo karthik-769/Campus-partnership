@@ -1,0 +1,238 @@
+[
+ {
+  "collegeSlug": "gprec-kurnool",
+  "academicYear": "2024-25",
+  "branch": "Civil",
+  "eligibleCount": 128,
+  "placedCount": 56,
+  "placementRate": 43.75,
+  "recruiterNames": [],
+  "packageMetrics": {
+   "averageLpa": 2.94,
+   "highestLpa": 4.5
+  },
+  "sourceUrl": "https://www.gprec.ac.in/placementdetails/2025%20-%20Summary.pdf",
+  "retrievedAt": "2026-12-06T00:00:00.000Z",
+  "confidence": "medium",
+  "verificationStatus": "unverified",
+  "dataOrigin": "public_source"
+ },
+ {
+  "collegeSlug": "gprec-kurnool",
+  "academicYear": "2024-25",
+  "branch": "EEE",
+  "eligibleCount": 135,
+  "placedCount": 47,
+  "placementRate": 34.81,
+  "recruiterNames": [],
+  "packageMetrics": {
+   "averageLpa": 3.83,
+   "highestLpa": 24
+  },
+  "sourceUrl": "https://www.gprec.ac.in/placementdetails/2025%20-%20Summary.pdf",
+  "retrievedAt": "2026-12-06T00:00:00.000Z",
+  "confidence": "medium",
+  "verificationStatus": "unverified",
+  "dataOrigin": "public_source"
+ },
+ {
+  "collegeSlug": "gprec-kurnool",
+  "academicYear": "2024-25",
+  "branch": "Mechanical",
+  "eligibleCount": 139,
+  "placedCount": 60,
+  "placementRate": 43.17,
+  "recruiterNames": [],
+  "packageMetrics": {
+   "averageLpa": 2.72,
+   "highestLpa": 5
+  },
+  "sourceUrl": "https://www.gprec.ac.in/placementdetails/2025%20-%20Summary.pdf",
+  "retrievedAt": "2026-12-06T00:00:00.000Z",
+  "confidence": "medium",
+  "verificationStatus": "unverified",
+  "dataOrigin": "public_source"
+ },
+ {
+  "collegeSlug": "gprec-kurnool",
+  "academicYear": "2024-25",
+  "branch": "CSE",
+  "eligibleCount": 213,
+  "placedCount": 130,
+  "placementRate": 61.03,
+  "recruiterNames": [],
+  "packageMetrics": {
+   "averageLpa": 4.6,
+   "highestLpa": 9.5
+  },
+  "sourceUrl": "https://www.gprec.ac.in/placementdetails/2025%20-%20Summary.pdf",
+  "retrievedAt": "2026-12-06T00:00:00.000Z",
+  "confidence": "medium",
+  "verificationStatus": "unverified",
+  "dataOrigin": "public_source"
+ },
+ {
+  "collegeSlug": "gprec-kurnool",
+  "academicYear": "2024-25",
+  "branch": "ECE",
+  "eligibleCount": 208,
+  "placedCount": 85,
+  "placementRate": 40.87,
+  "recruiterNames": [],
+  "packageMetrics": {
+   "averageLpa": 4.12,
+   "highestLpa": 16.83
+  },
+  "sourceUrl": "https://www.gprec.ac.in/placementdetails/2025%20-%20Summary.pdf",
+  "retrievedAt": "2026-12-06T00:00:00.000Z",
+  "confidence": "medium",
+  "verificationStatus": "unverified",
+  "dataOrigin": "public_source"
+ },
+ {
+  "collegeSlug": "gprec-kurnool",
+  "academicYear": "2024-25",
+  "branch": "CST",
+  "eligibleCount": 73,
+  "placedCount": 33,
+  "placementRate": 45.21,
+  "recruiterNames": [],
+  "packageMetrics": {
+   "averageLpa": 4.32,
+   "highestLpa": 6.75
+  },
+  "sourceUrl": "https://www.gprec.ac.in/placementdetails/2025%20-%20Summary.pdf",
+  "retrievedAt": "2026-12-06T00:00:00.000Z",
+  "confidence": "medium",
+  "verificationStatus": "unverified",
+  "dataOrigin": "public_source"
+ },
+ {
+  "collegeSlug": "gprec-kurnool",
+  "academicYear": "2024-25",
+  "branch": "CSBS",
+  "eligibleCount": 70,
+  "placedCount": 29,
+  "placementRate": 41.43,
+  "recruiterNames": [],
+  "packageMetrics": {
+   "averageLpa": 4.21,
+   "highestLpa": 9
+  },
+  "sourceUrl": "https://www.gprec.ac.in/placementdetails/2025%20-%20Summary.pdf",
+  "retrievedAt": "2026-12-06T00:00:00.000Z",
+  "confidence": "medium",
+  "verificationStatus": "unverified",
+  "dataOrigin": "public_source"
+ },
+ {
+  "collegeSlug": "gprec-kurnool",
+  "academicYear": "2024-25",
+  "branch": "CSE (AI & ML)",
+  "eligibleCount": 71,
+  "placedCount": 41,
+  "placementRate": 57.75,
+  "recruiterNames": [],
+  "packageMetrics": {
+   "averageLpa": 4.51,
+   "highestLpa": 7
+  },
+  "sourceUrl": "https://www.gprec.ac.in/placementdetails/2025%20-%20Summary.pdf",
+  "retrievedAt": "2026-12-06T00:00:00.000Z",
+  "confidence": "medium",
+  "verificationStatus": "unverified",
+  "dataOrigin": "public_source"
+ },
+ {
+  "collegeSlug": "gprec-kurnool",
+  "academicYear": "2024-25",
+  "branch": "CSE (Data Science)",
+  "eligibleCount": 72,
+  "placedCount": 32,
+  "placementRate": 44.44,
+  "recruiterNames": [],
+  "packageMetrics": {
+   "averageLpa": 4.82,
+   "highestLpa": 18
+  },
+  "sourceUrl": "https://www.gprec.ac.in/placementdetails/2025%20-%20Summary.pdf",
+  "retrievedAt": "2026-12-06T00:00:00.000Z",
+  "confidence": "medium",
+  "verificationStatus": "unverified",
+  "dataOrigin": "public_source"
+ },
+ {
+  "collegeSlug": "iiitdm-kurnool",
+  "academicYear": "2024-25",
+  "branch": "All",
+  "eligibleCount": null,
+  "placedCount": null,
+  "placementRate": null,
+  "recruiterNames": [
+   "Infosys",
+   "Musigma"
+  ],
+  "packageMetrics": {
+   "averageLpa": 7.64,
+   "highestLpa": 22
+  },
+  "sourceUrl": "https://files.iiitk.ac.in/uploads/placements/2024_25_stats.pdf",
+  "retrievedAt": "2026-12-06T00:00:00.000Z",
+  "confidence": "medium",
+  "verificationStatus": "unverified",
+  "dataOrigin": "public_source"
+ },
+ {
+  "collegeSlug": "ashoka-womens-engineering-college-kurnool",
+  "academicYear": "2024-25",
+  "branch": "All",
+  "eligibleCount": null,
+  "placedCount": null,
+  "placementRate": null,
+  "recruiterNames": [
+   "Cognizant",
+   "Infosys",
+   "Accenture",
+   "Capgemini",
+   "ICICI Bank"
+  ],
+  "packageMetrics": {
+   "highestLpa": 10
+  },
+  "sourceUrl": "https://www.ashokacollege.in/wp-content/uploads/2026/05/Placements-data-2024-and-25.pdf",
+  "retrievedAt": "2026-12-06T00:00:00.000Z",
+  "confidence": "medium",
+  "verificationStatus": "unverified",
+  "dataOrigin": "public_source"
+ },
+ {
+  "collegeSlug": "dr-kv-subba-reddy-institute-of-technology-kurnool",
+  "academicYear": "2022-23",
+  "branch": "All",
+  "eligibleCount": null,
+  "placedCount": 116,
+  "placementRate": null,
+  "recruiterNames": [],
+  "packageMetrics": {},
+  "sourceUrl": "https://www.drkvsrit.ac.in/placement-record/index.html",
+  "retrievedAt": "2026-12-06T00:00:00.000Z",
+  "confidence": "medium",
+  "verificationStatus": "unverified",
+  "dataOrigin": "public_source"
+ },
+ {
+  "collegeSlug": "g-pullaiah-college-of-engineering-and-technology-kurnool",
+  "academicYear": "2023-24",
+  "branch": "All",
+  "eligibleCount": 601,
+  "placedCount": 435,
+  "placementRate": 72.38,
+  "recruiterNames": [],
+  "packageMetrics": {},
+  "sourceUrl": "https://www.careers360.com/colleges/g-pullaiah-college-of-engineering-and-technology-kurnool/placement",
+  "retrievedAt": "2026-12-06T00:00:00.000Z",
+  "confidence": "low",
+  "verificationStatus": "unverified",
+  "dataOrigin": "public_source"
+ }
+]

@@ -1,0 +1,227 @@
+[
+ {
+  "slug": "gprec-kurnool",
+  "name": "G. Pulla Reddy Engineering College",
+  "institutionType": "Autonomous engineering college",
+  "website": "https://www.gprec.ac.in/",
+  "city": "Kurnool",
+  "district": "Kurnool",
+  "state": "Andhra Pradesh",
+  "branches": [
+   "Civil",
+   "EEE",
+   "Mechanical",
+   "ECE",
+   "CSE",
+   "CSBS",
+   "CSE (AI & ML)",
+   "CSE (Data Science)",
+   "CST"
+  ],
+  "contacts": [
+   {
+    "designation": "General enquiries",
+    "officialChannel": "info@gprec.ac.in",
+    "sourceUrl": "https://www.gprec.ac.in/",
+    "verificationStatus": "unverified"
+   }
+  ],
+  "source": {
+   "sourceUrl": "https://www.gprec.ac.in/",
+   "retrievedAt": "2026-12-06T00:00:00.000Z",
+   "verificationStatus": "unverified",
+   "dataOrigin": "public_source"
+  },
+  "notes": "Profile and placement figures from the college website."
+ },
+ {
+  "slug": "iiitdm-kurnool",
+  "name": "IIITDM Kurnool",
+  "institutionType": "Institute of national importance",
+  "website": null,
+  "city": "Kurnool",
+  "district": "Kurnool",
+  "state": "Andhra Pradesh",
+  "branches": [
+   "AI & Data Science",
+   "CSE",
+   "ECE",
+   "Mechanical"
+  ],
+  "contacts": [],
+  "source": {
+   "sourceUrl": "https://www.collegepravesh.com/engineering-colleges/iiitdm-kurnool/",
+   "retrievedAt": "2026-12-06T00:00:00.000Z",
+   "verificationStatus": "unverified",
+   "dataOrigin": "public_source"
+  },
+  "notes": "Branches from a third-party directory. Placement figures from the institute's 2024-25 statistics file."
+ },
+ {
+  "slug": "ashoka-womens-engineering-college-kurnool",
+  "name": "Ashoka Women's Engineering College",
+  "institutionType": "Women's engineering college",
+  "website": "https://www.ashokacollege.in/",
+  "city": "Kurnool",
+  "district": "Kurnool",
+  "state": "Andhra Pradesh",
+  "branches": [
+   "CSE",
+   "CSE (AI)",
+   "ECE",
+   "EEE"
+  ],
+  "contacts": [
+   {
+    "designation": "Training and Placement",
+    "officialChannel": "placements@ashokacollege.in",
+    "sourceUrl": "https://www.ashokacollege.in/placement-overview/",
+    "verificationStatus": "unverified"
+   }
+  ],
+  "source": {
+   "sourceUrl": "https://www.ashokacollege.in/placement-overview/",
+   "retrievedAt": "2026-12-06T00:00:00.000Z",
+   "verificationStatus": "unverified",
+   "dataOrigin": "public_source"
+  },
+  "notes": "From the college website."
+ },
+ {
+  "slug": "ravindra-college-of-engineering-for-women-kurnool",
+  "name": "Ravindra College of Engineering for Women",
+  "institutionType": "Autonomous women's engineering college",
+  "website": "https://www.recw.ac.in/",
+  "city": "Kurnool",
+  "district": "Kurnool",
+  "state": "Andhra Pradesh",
+  "branches": [
+   "CSE",
+   "CSE (AI)",
+   "ECE"
+  ],
+  "contacts": [
+   {
+    "designation": "Placement office",
+    "officialChannel": "placementofficer@recw.ac.in",
+    "sourceUrl": "https://www.recw.ac.in/contact-us/",
+    "verificationStatus": "unverified"
+   }
+  ],
+  "source": {
+   "sourceUrl": "https://www.recw.ac.in/contact-us/",
+   "retrievedAt": "2026-12-06T00:00:00.000Z",
+   "verificationStatus": "unverified",
+   "dataOrigin": "public_source"
+  },
+  "notes": "From the college website. Its home page reports 149+ placements for 2024, with no eligible count."
+ },
+ {
+  "slug": "dr-kv-subba-reddy-institute-of-technology-kurnool",
+  "name": "Dr. K.V. Subba Reddy Institute of Technology",
+  "institutionType": "Autonomous engineering college",
+  "website": "https://www.drkvsrit.ac.in/",
+  "city": "Kurnool",
+  "district": "Kurnool",
+  "state": "Andhra Pradesh",
+  "branches": [
+   "CSE",
+   "CSE (AI & ML)",
+   "CSE (AI)",
+   "Data Science",
+   "ECE",
+   "EEE",
+   "Civil",
+   "Mechanical"
+  ],
+  "contacts": [
+   {
+    "designation": "Principal",
+    "officialChannel": "drkvsr.principal@gmail.com",
+    "sourceUrl": "https://www.drkvsrit.ac.in/index.html",
+    "verificationStatus": "unverified"
+   }
+  ],
+  "source": {
+   "sourceUrl": "https://www.drkvsrit.ac.in/index.html",
+   "retrievedAt": "2026-12-06T00:00:00.000Z",
+   "verificationStatus": "unverified",
+   "dataOrigin": "public_source"
+  },
+  "notes": "From the college website. The listed email is a Gmail address."
+ },
+ {
+  "slug": "g-pullaiah-college-of-engineering-and-technology-kurnool",
+  "name": "G. Pullaiah College of Engineering and Technology",
+  "institutionType": "Autonomous engineering college",
+  "website": "https://www.gpcet.ac.in/",
+  "city": "Kurnool",
+  "district": "Kurnool",
+  "state": "Andhra Pradesh",
+  "branches": [
+   "CSE",
+   "CSE (AI)",
+   "CSE (IoT)",
+   "Civil",
+   "ECE",
+   "EEE",
+   "Mechanical"
+  ],
+  "contacts": [
+   {
+    "designation": "Principal (listed in a 2017-18 report)",
+    "officialChannel": "principal@gpcet.ac.in",
+    "sourceUrl": "http://www.gpcet.ac.in/wp-content/uploads/2018/11/AQAR-GPCET-2017-18-FINAL.pdf",
+    "verificationStatus": "unverified"
+   }
+  ],
+  "source": {
+   "sourceUrl": "http://online.gpcet.ac.in/",
+   "retrievedAt": "2026-12-06T00:00:00.000Z",
+   "verificationStatus": "unverified",
+   "dataOrigin": "public_source"
+  },
+  "notes": "Branches from the college site. Placement figure is third-party."
+ },
+ {
+  "slug": "brindavan-institute-of-technology-and-science-kurnool",
+  "name": "Brindavan Institute of Technology and Science",
+  "institutionType": "Engineering college",
+  "website": "https://bitskurnool.edu.in/",
+  "city": "Kurnool",
+  "district": "Kurnool",
+  "state": "Andhra Pradesh",
+  "branches": [],
+  "contacts": [],
+  "source": {
+   "sourceUrl": "https://www.joonsquare.com/colleges/brindavan-institute-of-technology-and-science-kurnool",
+   "retrievedAt": "2026-12-06T00:00:00.000Z",
+   "verificationStatus": "unverified",
+   "dataOrigin": "public_source"
+  },
+  "notes": "Basic details from third-party directories only. Branches and placements not found."
+ },
+ {
+  "slug": "st-johns-college-of-engineering-and-technology-yemmiganur",
+  "name": "St. Johns College of Engineering and Technology",
+  "institutionType": "Engineering college",
+  "website": null,
+  "city": "Yemmiganur",
+  "district": "Kurnool",
+  "state": "Andhra Pradesh",
+  "branches": [
+   "CSE",
+   "ECE",
+   "EEE",
+   "Mechanical"
+  ],
+  "contacts": [],
+  "source": {
+   "sourceUrl": "https://collegedunia.com/college/15311-st-johns-college-of-engineering-and-technology-yemmiganur-sjcet-kurnool",
+   "retrievedAt": "2026-12-06T00:00:00.000Z",
+   "verificationStatus": "unverified",
+   "dataOrigin": "public_source"
+  },
+  "notes": "Third-party directory details only. Placements not found."
+ }
+]

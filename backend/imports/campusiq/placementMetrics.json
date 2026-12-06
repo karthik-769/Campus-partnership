@@ -1,0 +1,820 @@
+[
+  {
+    "collegeSlug": "complete-hyderabad-engineering-college",
+    "academicYear": "2025-26",
+    "branch": "CSE",
+    "eligibleCount": 180,
+    "placedCount": 144,
+    "placementRate": 80,
+    "recruiterNames": [
+      "Demo Cloud Systems",
+      "Demo Software Labs",
+      "Demo Analytics Group"
+    ],
+    "packageMetrics": {
+      "averageLpa": 7.2,
+      "highestLpa": 18.0
+    },
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-01T00:00:00.000Z",
+    "confidence": "medium",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "complete-hyderabad-engineering-college",
+    "academicYear": "2025-26",
+    "branch": "IT",
+    "eligibleCount": 120,
+    "placedCount": 90,
+    "placementRate": 75,
+    "recruiterNames": [
+      "Demo Cloud Systems",
+      "Demo Digital Services"
+    ],
+    "packageMetrics": {
+      "averageLpa": 6.8,
+      "highestLpa": 14.0
+    },
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-01T00:00:00.000Z",
+    "confidence": "medium",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "complete-hyderabad-engineering-college",
+    "academicYear": "2025-26",
+    "branch": "ECE",
+    "eligibleCount": 100,
+    "placedCount": 62,
+    "placementRate": 62,
+    "recruiterNames": [
+      "Demo Embedded Technologies"
+    ],
+    "packageMetrics": {
+      "averageLpa": 5.4,
+      "highestLpa": 10.0
+    },
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-01T00:00:00.000Z",
+    "confidence": "medium",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "demo-hyderabad-institute-of-technology",
+    "academicYear": "2024-25",
+    "branch": "CSE",
+    "eligibleCount": 120,
+    "placedCount": 78,
+    "placementRate": 65,
+    "recruiterNames": [
+      "Demo Software Recruiter"
+    ],
+    "confidence": "low",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "demo-hyderabad-institute-of-technology",
+    "academicYear": "2024-25",
+    "branch": "IT",
+    "eligibleCount": 80,
+    "placedCount": 44,
+    "placementRate": 55,
+    "recruiterNames": [],
+    "confidence": "low",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "demo-secunderabad-engineering-college",
+    "academicYear": "2024-25",
+    "branch": "CSE",
+    "eligibleCount": 100,
+    "placedCount": 68,
+    "placementRate": 68,
+    "recruiterNames": [
+      "Demo Product Company"
+    ],
+    "confidence": "low",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "demo-gachibowli-college-of-engineering",
+    "academicYear": "2024-25",
+    "branch": "AI-DS",
+    "eligibleCount": null,
+    "placedCount": null,
+    "placementRate": null,
+    "recruiterNames": [],
+    "confidence": "unknown",
+    "verificationStatus": "unknown",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "demo-warangal-technical-campus",
+    "academicYear": "2024-25",
+    "branch": "CSE",
+    "eligibleCount": 90,
+    "placedCount": 36,
+    "placementRate": 40,
+    "recruiterNames": [],
+    "confidence": "low",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "demo-hitech-city-engineering-school",
+    "academicYear": "2024-25",
+    "branch": "CSE",
+    "eligibleCount": 110,
+    "placedCount": 72,
+    "placementRate": 65.45,
+    "recruiterNames": [
+      "Demo Cloud Partner"
+    ],
+    "confidence": "low",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "complete-warangal-technology-college",
+    "academicYear": "2025-26",
+    "branch": "CSE",
+    "eligibleCount": 140,
+    "placedCount": 91,
+    "placementRate": 65,
+    "recruiterNames": [
+      "Demo Product Engineering",
+      "Demo IT Services"
+    ],
+    "packageMetrics": {
+      "averageLpa": 5.8,
+      "highestLpa": 12.0
+    },
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-02T00:00:00.000Z",
+    "confidence": "medium",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "complete-warangal-technology-college",
+    "academicYear": "2025-26",
+    "branch": "AI-DS",
+    "eligibleCount": 90,
+    "placedCount": 49,
+    "placementRate": 54.44,
+    "recruiterNames": [
+      "Demo Analytics Group"
+    ],
+    "packageMetrics": {
+      "averageLpa": 5.2,
+      "highestLpa": 10.0
+    },
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-02T00:00:00.000Z",
+    "confidence": "medium",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "complete-warangal-technology-college",
+    "academicYear": "2025-26",
+    "branch": "ECE",
+    "eligibleCount": 80,
+    "placedCount": 52,
+    "placementRate": 65,
+    "recruiterNames": [
+      "Demo Embedded Technologies",
+      "Demo IoT Works"
+    ],
+    "packageMetrics": {
+      "averageLpa": 5.0,
+      "highestLpa": 9.0
+    },
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-02T00:00:00.000Z",
+    "confidence": "medium",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "complete-hyderabad-engineering-college",
+    "academicYear": "2024-25",
+    "branch": "CSE",
+    "eligibleCount": 173,
+    "placedCount": 133,
+    "placementRate": 76.9,
+    "recruiterNames": [
+      "Demo Cloud Systems",
+      "Demo Software Labs"
+    ],
+    "packageMetrics": {
+      "averageLpa": 6.8,
+      "highestLpa": 17.1
+    },
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-01T00:00:00.000Z",
+    "confidence": "low",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "complete-hyderabad-engineering-college",
+    "academicYear": "2023-24",
+    "branch": "CSE",
+    "eligibleCount": 166,
+    "placedCount": 121,
+    "placementRate": 72.9,
+    "recruiterNames": [
+      "Demo Cloud Systems",
+      "Demo Software Labs"
+    ],
+    "packageMetrics": {
+      "averageLpa": 6.5,
+      "highestLpa": 16.2
+    },
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-01T00:00:00.000Z",
+    "confidence": "low",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "complete-hyderabad-engineering-college",
+    "academicYear": "2022-23",
+    "branch": "CSE",
+    "eligibleCount": 158,
+    "placedCount": 114,
+    "placementRate": 72.2,
+    "recruiterNames": [
+      "Demo Cloud Systems",
+      "Demo Software Labs"
+    ],
+    "packageMetrics": {
+      "averageLpa": 6.1,
+      "highestLpa": 15.3
+    },
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-01T00:00:00.000Z",
+    "confidence": "low",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "complete-hyderabad-engineering-college",
+    "academicYear": "2024-25",
+    "branch": "IT",
+    "eligibleCount": 115,
+    "placedCount": 80,
+    "placementRate": 69.6,
+    "recruiterNames": [
+      "Demo Cloud Systems",
+      "Demo Digital Services"
+    ],
+    "packageMetrics": {
+      "averageLpa": 6.5,
+      "highestLpa": 13.3
+    },
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-01T00:00:00.000Z",
+    "confidence": "low",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "complete-hyderabad-engineering-college",
+    "academicYear": "2023-24",
+    "branch": "IT",
+    "eligibleCount": 110,
+    "placedCount": 74,
+    "placementRate": 67.3,
+    "recruiterNames": [
+      "Demo Cloud Systems",
+      "Demo Digital Services"
+    ],
+    "packageMetrics": {
+      "averageLpa": 6.1,
+      "highestLpa": 12.6
+    },
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-01T00:00:00.000Z",
+    "confidence": "low",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "complete-hyderabad-engineering-college",
+    "academicYear": "2022-23",
+    "branch": "IT",
+    "eligibleCount": 106,
+    "placedCount": 72,
+    "placementRate": 67.9,
+    "recruiterNames": [
+      "Demo Cloud Systems",
+      "Demo Digital Services"
+    ],
+    "packageMetrics": {
+      "averageLpa": 5.8,
+      "highestLpa": 11.9
+    },
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-01T00:00:00.000Z",
+    "confidence": "low",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "complete-hyderabad-engineering-college",
+    "academicYear": "2024-25",
+    "branch": "ECE",
+    "eligibleCount": 96,
+    "placedCount": 55,
+    "placementRate": 57.3,
+    "recruiterNames": [
+      "Demo Embedded Technologies"
+    ],
+    "packageMetrics": {
+      "averageLpa": 5.1,
+      "highestLpa": 9.5
+    },
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-01T00:00:00.000Z",
+    "confidence": "low",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "complete-hyderabad-engineering-college",
+    "academicYear": "2023-24",
+    "branch": "ECE",
+    "eligibleCount": 92,
+    "placedCount": 52,
+    "placementRate": 56.5,
+    "recruiterNames": [
+      "Demo Embedded Technologies"
+    ],
+    "packageMetrics": {
+      "averageLpa": 4.9,
+      "highestLpa": 9.0
+    },
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-01T00:00:00.000Z",
+    "confidence": "low",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "complete-hyderabad-engineering-college",
+    "academicYear": "2022-23",
+    "branch": "ECE",
+    "eligibleCount": 88,
+    "placedCount": 48,
+    "placementRate": 54.5,
+    "recruiterNames": [
+      "Demo Embedded Technologies"
+    ],
+    "packageMetrics": {
+      "averageLpa": 4.6,
+      "highestLpa": 8.5
+    },
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-01T00:00:00.000Z",
+    "confidence": "low",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "demo-hyderabad-institute-of-technology",
+    "academicYear": "2023-24",
+    "branch": "CSE",
+    "eligibleCount": 115,
+    "placedCount": 69,
+    "placementRate": 60.0,
+    "recruiterNames": [
+      "Demo Software Recruiter"
+    ],
+    "packageMetrics": {},
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-01T00:00:00.000Z",
+    "confidence": "low",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "demo-hyderabad-institute-of-technology",
+    "academicYear": "2022-23",
+    "branch": "CSE",
+    "eligibleCount": 110,
+    "placedCount": 67,
+    "placementRate": 60.9,
+    "recruiterNames": [
+      "Demo Software Recruiter"
+    ],
+    "packageMetrics": {},
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-01T00:00:00.000Z",
+    "confidence": "low",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "demo-hyderabad-institute-of-technology",
+    "academicYear": "2021-22",
+    "branch": "CSE",
+    "eligibleCount": 106,
+    "placedCount": 58,
+    "placementRate": 54.7,
+    "recruiterNames": [
+      "Demo Software Recruiter"
+    ],
+    "packageMetrics": {},
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-01T00:00:00.000Z",
+    "confidence": "low",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "demo-hyderabad-institute-of-technology",
+    "academicYear": "2023-24",
+    "branch": "IT",
+    "eligibleCount": 77,
+    "placedCount": 38,
+    "placementRate": 49.4,
+    "recruiterNames": [],
+    "packageMetrics": {},
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-01T00:00:00.000Z",
+    "confidence": "low",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "demo-hyderabad-institute-of-technology",
+    "academicYear": "2022-23",
+    "branch": "IT",
+    "eligibleCount": 74,
+    "placedCount": 35,
+    "placementRate": 47.3,
+    "recruiterNames": [],
+    "packageMetrics": {},
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-01T00:00:00.000Z",
+    "confidence": "low",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "demo-hyderabad-institute-of-technology",
+    "academicYear": "2021-22",
+    "branch": "IT",
+    "eligibleCount": 70,
+    "placedCount": 33,
+    "placementRate": 47.1,
+    "recruiterNames": [],
+    "packageMetrics": {},
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-01T00:00:00.000Z",
+    "confidence": "low",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "demo-secunderabad-engineering-college",
+    "academicYear": "2023-24",
+    "branch": "CSE",
+    "eligibleCount": 96,
+    "placedCount": 63,
+    "placementRate": 65.6,
+    "recruiterNames": [
+      "Demo Product Company"
+    ],
+    "packageMetrics": {},
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-01T00:00:00.000Z",
+    "confidence": "low",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "demo-secunderabad-engineering-college",
+    "academicYear": "2022-23",
+    "branch": "CSE",
+    "eligibleCount": 92,
+    "placedCount": 55,
+    "placementRate": 59.8,
+    "recruiterNames": [
+      "Demo Product Company"
+    ],
+    "packageMetrics": {},
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-01T00:00:00.000Z",
+    "confidence": "low",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "demo-secunderabad-engineering-college",
+    "academicYear": "2021-22",
+    "branch": "CSE",
+    "eligibleCount": 88,
+    "placedCount": 51,
+    "placementRate": 58.0,
+    "recruiterNames": [
+      "Demo Product Company"
+    ],
+    "packageMetrics": {},
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-01T00:00:00.000Z",
+    "confidence": "low",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "demo-warangal-technical-campus",
+    "academicYear": "2023-24",
+    "branch": "CSE",
+    "eligibleCount": 86,
+    "placedCount": 30,
+    "placementRate": 34.9,
+    "recruiterNames": [],
+    "packageMetrics": {},
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-01T00:00:00.000Z",
+    "confidence": "low",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "demo-warangal-technical-campus",
+    "academicYear": "2022-23",
+    "branch": "CSE",
+    "eligibleCount": 83,
+    "placedCount": 30,
+    "placementRate": 36.1,
+    "recruiterNames": [],
+    "packageMetrics": {},
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-01T00:00:00.000Z",
+    "confidence": "low",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "demo-warangal-technical-campus",
+    "academicYear": "2021-22",
+    "branch": "CSE",
+    "eligibleCount": 79,
+    "placedCount": 25,
+    "placementRate": 31.6,
+    "recruiterNames": [],
+    "packageMetrics": {},
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-01T00:00:00.000Z",
+    "confidence": "low",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "demo-hitech-city-engineering-school",
+    "academicYear": "2023-24",
+    "branch": "CSE",
+    "eligibleCount": 106,
+    "placedCount": 64,
+    "placementRate": 60.4,
+    "recruiterNames": [
+      "Demo Cloud Partner"
+    ],
+    "packageMetrics": {},
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-01T00:00:00.000Z",
+    "confidence": "low",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "demo-hitech-city-engineering-school",
+    "academicYear": "2022-23",
+    "branch": "CSE",
+    "eligibleCount": 101,
+    "placedCount": 62,
+    "placementRate": 61.4,
+    "recruiterNames": [
+      "Demo Cloud Partner"
+    ],
+    "packageMetrics": {},
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-01T00:00:00.000Z",
+    "confidence": "low",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "demo-hitech-city-engineering-school",
+    "academicYear": "2021-22",
+    "branch": "CSE",
+    "eligibleCount": 97,
+    "placedCount": 53,
+    "placementRate": 54.6,
+    "recruiterNames": [
+      "Demo Cloud Partner"
+    ],
+    "packageMetrics": {},
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-01T00:00:00.000Z",
+    "confidence": "low",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "complete-warangal-technology-college",
+    "academicYear": "2024-25",
+    "branch": "CSE",
+    "eligibleCount": 134,
+    "placedCount": 82,
+    "placementRate": 61.2,
+    "recruiterNames": [
+      "Demo Product Engineering",
+      "Demo IT Services"
+    ],
+    "packageMetrics": {
+      "averageLpa": 5.5,
+      "highestLpa": 11.4
+    },
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-01T00:00:00.000Z",
+    "confidence": "low",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "complete-warangal-technology-college",
+    "academicYear": "2023-24",
+    "branch": "CSE",
+    "eligibleCount": 129,
+    "placedCount": 79,
+    "placementRate": 61.2,
+    "recruiterNames": [
+      "Demo Product Engineering",
+      "Demo IT Services"
+    ],
+    "packageMetrics": {
+      "averageLpa": 5.2,
+      "highestLpa": 10.8
+    },
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-01T00:00:00.000Z",
+    "confidence": "low",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "complete-warangal-technology-college",
+    "academicYear": "2022-23",
+    "branch": "CSE",
+    "eligibleCount": 123,
+    "placedCount": 66,
+    "placementRate": 53.7,
+    "recruiterNames": [
+      "Demo Product Engineering",
+      "Demo IT Services"
+    ],
+    "packageMetrics": {
+      "averageLpa": 4.9,
+      "highestLpa": 10.2
+    },
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-01T00:00:00.000Z",
+    "confidence": "low",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "complete-warangal-technology-college",
+    "academicYear": "2024-25",
+    "branch": "AI-DS",
+    "eligibleCount": 86,
+    "placedCount": 46,
+    "placementRate": 53.5,
+    "recruiterNames": [
+      "Demo Analytics Group"
+    ],
+    "packageMetrics": {
+      "averageLpa": 4.9,
+      "highestLpa": 9.5
+    },
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-01T00:00:00.000Z",
+    "confidence": "low",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "complete-warangal-technology-college",
+    "academicYear": "2023-24",
+    "branch": "AI-DS",
+    "eligibleCount": 83,
+    "placedCount": 42,
+    "placementRate": 50.6,
+    "recruiterNames": [
+      "Demo Analytics Group"
+    ],
+    "packageMetrics": {
+      "averageLpa": 4.7,
+      "highestLpa": 9.0
+    },
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-01T00:00:00.000Z",
+    "confidence": "low",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "complete-warangal-technology-college",
+    "academicYear": "2022-23",
+    "branch": "AI-DS",
+    "eligibleCount": 79,
+    "placedCount": 37,
+    "placementRate": 46.8,
+    "recruiterNames": [
+      "Demo Analytics Group"
+    ],
+    "packageMetrics": {
+      "averageLpa": 4.4,
+      "highestLpa": 8.5
+    },
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-01T00:00:00.000Z",
+    "confidence": "low",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "complete-warangal-technology-college",
+    "academicYear": "2024-25",
+    "branch": "ECE",
+    "eligibleCount": 77,
+    "placedCount": 46,
+    "placementRate": 59.7,
+    "recruiterNames": [
+      "Demo Embedded Technologies",
+      "Demo IoT Works"
+    ],
+    "packageMetrics": {
+      "averageLpa": 4.8,
+      "highestLpa": 8.5
+    },
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-01T00:00:00.000Z",
+    "confidence": "low",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "complete-warangal-technology-college",
+    "academicYear": "2023-24",
+    "branch": "ECE",
+    "eligibleCount": 74,
+    "placedCount": 43,
+    "placementRate": 58.1,
+    "recruiterNames": [
+      "Demo Embedded Technologies",
+      "Demo IoT Works"
+    ],
+    "packageMetrics": {
+      "averageLpa": 4.5,
+      "highestLpa": 8.1
+    },
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-01T00:00:00.000Z",
+    "confidence": "low",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  },
+  {
+    "collegeSlug": "complete-warangal-technology-college",
+    "academicYear": "2022-23",
+    "branch": "ECE",
+    "eligibleCount": 70,
+    "placedCount": 38,
+    "placementRate": 54.3,
+    "recruiterNames": [
+      "Demo Embedded Technologies",
+      "Demo IoT Works"
+    ],
+    "packageMetrics": {
+      "averageLpa": 4.2,
+      "highestLpa": 7.6
+    },
+    "sourceUrl": null,
+    "retrievedAt": "2026-12-01T00:00:00.000Z",
+    "confidence": "low",
+    "verificationStatus": "unverified",
+    "dataOrigin": "synthetic_demo"
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "slug": "industry-ready-python-data-analytics",
+    "name": "Industry-Ready Python and Data Analytics",
+    "skills": ["Python", "SQL", "Data analysis", "APIs"],
+    "targetBranches": ["CSE", "IT", "AI-DS"],
+    "targetAudience": "Second- and third-year CSE, IT, and AI-DS students",
+    "duration": "8 weeks",
+    "deliveryMode": "Hybrid",
+    "expectedOutcomes": ["Build portfolio projects", "Use Python and SQL for practical analysis"],
+    "dataOrigin": "configured"
+  },
+  {
+    "slug": "cloud-and-full-stack-readiness",
+    "name": "Cloud and Full-Stack Readiness",
+    "skills": ["JavaScript", "REST APIs", "Cloud fundamentals", "Deployment"],
+    "targetBranches": ["CSE", "IT"],
+    "targetAudience": "Pre-final-year CSE and IT students",
+    "duration": "6 weeks",
+    "deliveryMode": "Instructor-led online",
+    "expectedOutcomes": ["Deploy a full-stack application", "Understand production delivery basics"],
+    "dataOrigin": "configured"
+  },
+  {
+    "slug": "embedded-and-iot-foundations",
+    "name": "Embedded Systems and IoT Foundations",
+    "skills": ["Microcontrollers", "Sensors", "C/C++", "IoT protocols"],
+    "targetBranches": ["ECE", "EEE"],
+    "targetAudience": "ECE and EEE students interested in embedded systems",
+    "duration": "5 weeks",
+    "deliveryMode": "Campus workshop",
+    "expectedOutcomes": ["Build a sensor-based prototype", "Understand basic IoT architecture"],
+    "dataOrigin": "configured"
+  }
+]
